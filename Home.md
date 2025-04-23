@@ -5,6 +5,7 @@ FLARM Terminal can be used to monitor and control a FLARM device via the standar
 ### Update Cable Wiring
 ![image](https://github.com/user-attachments/assets/56cb00c9-489f-4bfd-9b33-b225c30fc2e3)
 
+You can easily make this cable yourself, or buy one from your local gliding equipment dealer.
 
 Once connected, use the Command menu to request information or change some of the settings of your device. The command set is based on the documentation provided by FLARM.
 
